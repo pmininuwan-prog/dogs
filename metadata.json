@@ -1,0 +1,7 @@
+{
+  "name": "SocialPost AI - Facebook Edition",
+  "description": "An AI-powered social media manager that transforms simple ideas into high-engagement Facebook posts with beautiful generated images.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
